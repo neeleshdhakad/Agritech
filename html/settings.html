@@ -1,0 +1,406 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — System Settings</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+  <link rel="stylesheet" href="../css/pages/settings.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="selling-location.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="settings.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              <span>Settings</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="btn-upgrade" style="background:#cbfbe0; color:#0d1e15; border: 1px solid #cbfbe0;">Upgrade Plan</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar -->
+      <header class="dash-navbar" style="border-bottom: 1px solid rgba(0,0,0,0.05); margin-bottom: 32px;">
+        <div class="dash-navbar__search" style="background: rgba(0,0,0,0.03); border:none;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A8F89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search settings...">
+        </div>
+        
+        <div class="dash-navbar__actions">
+          <div class="dash-navbar__weather-pill" style="background:transparent; color:#396f52;">
+            <span>Weather: 24°C</span>
+          </div>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn" style="border-right: 1px solid #eef1ef; padding-right:16px; border-radius:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          
+          <div class="dash-navbar__profile" style="display:flex; align-items:center; gap:12px; margin-left:8px;">
+            <div class="dash-navbar__avatar" style="margin:0;">
+              <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+            </div>
+            <div style="display:flex; flex-direction:column;">
+              <strong style="font-size:0.85rem; color:#1a2e2a;">James Thorne</strong>
+              <span style="font-size:0.7rem; color:#7a8f89;">Owner, GreenWay Estates</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div class="dashboard-content" style="padding-top:0;">
+        
+        <!-- Page Header -->
+        <div class="page-header" style="align-items:flex-start;">
+          <div class="page-header__title-area">
+            <h1 class="page-title" style="font-size:2.2rem;">System Settings</h1>
+            <p class="page-subtitle">Manage your personal and farm configuration.</p>
+          </div>
+          <div class="page-header__actions">
+            <button class="btn-primary" style="background:#0d1e15; border-color:#0d1e15;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+              Save All Changes
+            </button>
+          </div>
+        </div>
+
+        <!-- Settings Layout -->
+        <div class="settings-layout">
+          
+          <!-- Left Nav -->
+          <aside class="settings-nav">
+            <a href="#general" class="settings-nav-item active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              General Profile
+            </a>
+            <a href="#farm" class="settings-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              Farm Profile
+            </a>
+            <a href="#security" class="settings-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              Account & Security
+            </a>
+            <a href="#notifications" class="settings-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+              Notifications
+            </a>
+            <a href="#billing" class="settings-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+              Billing & Plan
+            </a>
+            <a href="#integrations" class="settings-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              Integrations
+            </a>
+          </aside>
+
+    <div class="sidebar-overlay"></div>
+
+          <!-- Right Content Area -->
+          <div class="settings-content">
+            
+            <!-- General Profile -->
+            <section id="general" class="settings-section">
+              <h2 class="section-title" style="margin-bottom:24px;">General Profile</h2>
+              
+              <div class="profile-edit-area">
+                <div class="profile-avatar-large">
+                  <img src="../assets/images/hero/farm-hero-bg.png" alt="James Thorne">
+                  <button class="btn-avatar-edit">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                  </button>
+                </div>
+                
+                <div class="profile-form">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>FARMER NAME</label>
+                      <input type="text" value="James Thorne">
+                    </div>
+                    <div class="form-group">
+                      <label>EMAIL ADDRESS</label>
+                      <input type="email" value="james.t@greenway.com">
+                    </div>
+                  </div>
+                  
+                  <div class="form-group" style="margin-top:16px;">
+                    <label>INTERFACE LANGUAGE</label>
+                    <div class="custom-select">
+                      <span>English (United States)</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Farm Profile -->
+            <section id="farm" class="settings-section">
+              <h2 class="section-title" style="margin-bottom:24px;">Farm Profile</h2>
+              
+              <div class="farm-profile-area">
+                <div class="farm-form">
+                  <div class="form-group">
+                    <label>FARM NAME</label>
+                    <input type="text" value="GreenWay Estates">
+                  </div>
+                  
+                  <div class="form-group">
+                    <label>GPS COORDINATES</label>
+                    <div class="form-row">
+                      <input type="text" value="34.0522° N">
+                      <input type="text" value="118.2437° W">
+                    </div>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label>PRIMARY CROP TYPES</label>
+                    <div class="crop-tags-wrap">
+                      <span class="crop-tag">Wheat <button><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></span>
+                      <span class="crop-tag">Corn <button><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></span>
+                      <button class="btn-add-tag">+ Add Crop</button>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="farm-img-preview">
+                  <img src="../assets/images/hero/farm-hero-bg.png" alt="Farm Overview">
+                  <div class="farm-img-overlay">
+                    <span class="farm-img-label">Farm Size</span>
+                    <strong class="farm-img-value">1,240 Acres</strong>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Notifications -->
+            <section id="notifications" class="settings-section">
+              <div class="section-header-flex">
+                <h2 class="section-title">Notifications</h2>
+                <button class="btn-link" style="color:#396f52; font-weight:600; font-size:0.85rem; border:none; background:transparent; cursor:pointer;">Mark all as read</button>
+              </div>
+              
+              <div class="notifications-list">
+                <!-- Toggle 1 -->
+                <div class="notif-row">
+                  <div class="notif-icon notif-icon--red">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                  </div>
+                  <div class="notif-info">
+                    <h4>Pest Alerts</h4>
+                    <p>Immediate alerts for detected infestations</p>
+                  </div>
+                  <div class="notif-actions">
+                    <span class="notif-status">EMAIL & PUSH</span>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked>
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                </div>
+                
+                <!-- Toggle 2 -->
+                <div class="notif-row">
+                  <div class="notif-icon notif-icon--green">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.9A7 7 0 0 0 4 12v.5A4.5 4.5 0 0 0 4 21h13Z"></path><line x1="8" y1="21" x2="8" y2="23"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="16" y1="21" x2="16" y2="23"></line></svg>
+                  </div>
+                  <div class="notif-info">
+                    <h4>Weather Warnings</h4>
+                    <p>Severe weather alerts for your coordinates</p>
+                  </div>
+                  <div class="notif-actions">
+                    <span class="notif-status">PUSH ONLY</span>
+                    <label class="toggle-switch">
+                      <input type="checkbox" checked>
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Toggle 3 -->
+                <div class="notif-row">
+                  <div class="notif-icon notif-icon--blue">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                  </div>
+                  <div class="notif-info">
+                    <h4>Market Price Changes</h4>
+                    <p>Daily summary of grain and crop futures</p>
+                  </div>
+                  <div class="notif-actions">
+                    <span class="notif-status">SMS ONLY</span>
+                    <label class="toggle-switch">
+                      <input type="checkbox">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Billing & Plan -->
+            <section id="billing" class="settings-section settings-section--highlighted">
+              <div class="section-header-flex" style="margin-bottom:24px;">
+                <div>
+                  <h2 class="section-title">Billing & Plan</h2>
+                  <p class="dash-card__subtitle">Your current subscription and payment history.</p>
+                </div>
+                <div class="badge badge--green-light" style="padding:6px 12px; font-size:0.8rem;">Premium Plan</div>
+              </div>
+              
+              <div class="billing-info-grid">
+                <div class="billing-box">
+                  <span class="billing-label">NEXT BILLING</span>
+                  <strong class="billing-value">Oct 12, 2024</strong>
+                </div>
+                <div class="billing-box">
+                  <span class="billing-label">MONTHLY COST</span>
+                  <strong class="billing-value">$149.00</strong>
+                </div>
+                <div class="billing-box">
+                  <span class="billing-label">PAYMENT METHOD</span>
+                  <strong class="billing-value" style="display:flex; align-items:center; gap:8px;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#396f52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+                    **** 8829
+                  </strong>
+                </div>
+              </div>
+              
+              <div class="billing-actions">
+                <button class="btn-dark">Upgrade to Enterprise</button>
+                <button class="btn-outline" style="background:#eef1ef; border-color:#eef1ef; color:#1a2e2a;">Update Payment</button>
+              </div>
+            </section>
+
+            <!-- Connected Integrations -->
+            <section id="integrations" class="settings-section">
+              <h2 class="section-title" style="margin-bottom:24px;">Connected Integrations</h2>
+              
+              <div class="integrations-grid">
+                
+                <div class="integration-card">
+                  <div class="int-icon int-icon--blue">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                  </div>
+                  <div class="int-info">
+                    <h4>Soil Sensors (v4)</h4>
+                    <span style="color:#16a34a;">Online • 42 Nodes</span>
+                  </div>
+                  <button class="btn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button>
+                </div>
+                
+                <div class="integration-card">
+                  <div class="int-icon int-icon--orange">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+                  </div>
+                  <div class="int-info">
+                    <h4>Drone-X Pro</h4>
+                    <span>Last flight: 2h ago</span>
+                  </div>
+                  <button class="btn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button>
+                </div>
+
+              </div>
+              
+              <button class="btn-dashed-full">+ Add New Sensor or Device</button>
+            </section>
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>

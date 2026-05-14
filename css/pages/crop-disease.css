@@ -1,0 +1,378 @@
+﻿/* ============================================
+   Agritech — Crop Disease Diagnostics Styles
+   ============================================ */
+
+/* ── Page Header ── */
+.ai-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.ai-status__label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #5c7b6b;
+  letter-spacing: 0.05em;
+}
+
+.ai-status__value {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #16a34a;
+  letter-spacing: 0.05em;
+}
+
+.ai-status__value .dot {
+  width: 8px;
+  height: 8px;
+  background: #16a34a;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(22, 163, 74, 0.6);
+}
+
+/* ── Top Grid ── */
+.disease-top-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* Scan Area Card */
+.scan-area-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scan-area__bg {
+  position: absolute;
+  inset: 0;
+  background: url('../../assets/images/hero/farm-hero-bg.png') center/cover;
+  filter: blur(2px);
+  transform: scale(1.05); /* Prevents blur edges */
+}
+
+.scan-area__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 46, 42, 0.4);
+}
+
+.scan-area__tag {
+  position: absolute;
+  background: rgba(13, 30, 21, 0.8);
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  z-index: 5;
+}
+
+.scan-area__tag--top {
+  top: 20px;
+  left: 20px;
+}
+
+.scan-area__tag--bottom {
+  bottom: 20px;
+  right: 20px;
+}
+
+.scan-area__content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scan-area__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.scan-area__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.scan-area__desc {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Diagnostic Result Card */
+.result-card {
+  padding: 32px;
+  position: relative;
+}
+
+.result-card .dash-card__title {
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.result-highlight {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background: #f8faf9;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.result-highlight__info {
+  flex: 1;
+}
+
+.result-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #7a8f89;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.result-condition {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  line-height: 1.2;
+}
+
+.result-highlight__score {
+  text-align: right;
+}
+
+.score-value {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.score-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+.result-progress {
+  height: 8px;
+  background: #eef1ef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.symptoms-list {
+  margin-bottom: 32px;
+}
+
+.symptoms-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  margin-bottom: 16px;
+}
+
+.symptom-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #eef1ef;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: #1a2e2a;
+}
+
+.symptom-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ── Action Plan Card ── */
+.action-plan-card {
+  padding: 32px;
+}
+
+.action-plan-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.action-plan-icon {
+  width: 48px;
+  height: 48px;
+  background: #795548; /* Brown/Earth accent */
+  color: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.phases-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.phase-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phase-title::before {
+  content: '';
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+}
+
+.phase-title--green { color: #16a34a; }
+.phase-title--green::before { background: #16a34a; }
+
+.phase-title--brown { color: #92400e; }
+.phase-title--brown::before { background: #92400e; }
+
+.phase-step {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  background: #ffffff;
+  border: 1px solid #eef1ef;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.step-num {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.phase-title--brown ~ .phase-step .step-num {
+  color: #92400e;
+}
+
+.step-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  margin-bottom: 8px;
+}
+
+.step-desc {
+  font-size: 0.85rem;
+  color: #5c7b6b;
+  line-height: 1.5;
+}
+
+.order-banner {
+  background: #0d1e15;
+  border-radius: 16px;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.order-banner__icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #bbf7d0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.order-banner__info {
+  flex: 1;
+}
+
+.order-banner__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.order-banner__desc {
+  font-size: 0.85rem;
+  color: #8dae9d;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .disease-top-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .phases-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .order-banner {
+    flex-direction: column;
+    text-align: center;
+    align-items: stretch;
+  }
+  
+  .order-banner__icon {
+    margin: 0 auto;
+  }
+}

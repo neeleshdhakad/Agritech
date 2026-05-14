@@ -1,0 +1,499 @@
+﻿/* ============================================
+   Agritech — Weather Specific Styles
+   ============================================ */
+
+/* ── Custom Navbar for Weather ── */
+.weather-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+}
+
+.weather-nav__title-area {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.weather-nav__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a2e2a;
+}
+
+/* ── Climate Alert ── */
+.climate-alert {
+  display: flex;
+  align-items: center;
+  background: #fee2e2;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.climate-alert__icon {
+  color: #dc2626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.climate-alert__text {
+  flex: 1;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #991b1b;
+}
+
+.climate-alert__btn {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ── Top Grid ── */
+.weather-top-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* Hero Weather Card */
+.weather-hero-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 32px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.weather-hero-card__bg {
+  position: absolute;
+  inset: 0;
+  background: url('../../assets/images/hero/farm-hero-bg.png') center/cover;
+}
+
+.weather-hero-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 25, 15, 0.4) 0%, rgba(10, 25, 15, 0.8) 100%);
+}
+
+.weather-hero-card__content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.weather-hero-card__condition {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.weather-hero-card__temp-row {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.weather-hero-card__temp {
+  font-family: 'Outfit', sans-serif;
+  font-size: 5.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.weather-hero-card__realfeel {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.weather-hero-card__stats {
+  display: flex;
+  gap: 48px;
+  margin-top: 32px;
+}
+
+.weather-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.weather-stat__label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+}
+
+.weather-stat__value {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+/* Rainfall Forecast */
+.rainfall-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.rainfall-card .card-header-flex {
+  padding: 24px 24px 0;
+  margin-bottom: 16px;
+}
+
+.rainfall-chart-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 24px;
+}
+
+.rainfall-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.rainfall-axis span {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #7a8f89;
+}
+
+.rainfall-accumulation {
+  background: #f4f7f5;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.accumulation-icon {
+  width: 36px;
+  height: 36px;
+  background: #bbf7d0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accumulation-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.acc-label {
+  font-size: 0.72rem;
+  color: #7a8f89;
+}
+
+.acc-value {
+  font-size: 0.95rem;
+  color: #1a2e2a;
+}
+
+/* ── 7-Day Outlook ── */
+.outlook-section {
+  margin-bottom: 24px;
+}
+
+.outlook-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.outlook-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #d0d8d3;
+  background: transparent;
+  color: #1a2e2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.outlook-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.outlook-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.outlook-card--active {
+  background: #2d4d3d;
+  color: #ffffff;
+}
+
+.outlook-day {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: inherit;
+}
+
+.outlook-card:not(.outlook-card--active) .outlook-day {
+  color: #1a2e2a;
+}
+
+.outlook-icon {
+  color: #396f52;
+}
+
+.outlook-card--active .outlook-icon {
+  color: #ffffff;
+}
+
+.outlook-temps {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.temp-high {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.temp-low {
+  font-size: 0.8rem;
+  color: inherit;
+  opacity: 0.6;
+}
+
+/* ── Bottom Grid ── */
+.weather-bottom-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.detail-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.detail-card__body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+}
+
+.detail-card__footer-text {
+  font-size: 0.78rem;
+  color: #7a8f89;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 16px;
+}
+
+/* Humidity */
+.ring-chart--large {
+  width: 140px;
+  height: 140px;
+  margin: 0;
+}
+
+.ring-value-large {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.ring-value-large strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  line-height: 1;
+}
+
+.ring-value-large span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+/* Wind Dynamics */
+.wind-info {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.wind-speed {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.wind-speed strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  line-height: 1;
+}
+
+.wind-speed span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+.wind-dir {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #396f52;
+}
+
+.wind-progress {
+  width: 100%;
+}
+
+.wind-progress-bar {
+  height: 6px;
+  background: #f1f5f2;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.wind-progress-fill {
+  height: 100%;
+  background: #396f52;
+  border-radius: 4px;
+}
+
+.wind-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #7a8f89;
+  letter-spacing: 0.05em;
+}
+
+/* UV Exposure */
+.uv-body {
+  position: relative;
+  gap: 20px;
+}
+
+.uv-badge {
+  width: 64px;
+  height: 64px;
+  background: #0d1e15;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.uv-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.uv-info strong {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+.uv-info span {
+  font-size: 0.75rem;
+  color: #7a8f89;
+}
+
+.uv-action-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: #0d1e15;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .weather-top-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .outlook-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .weather-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}

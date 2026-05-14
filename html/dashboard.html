@@ -1,0 +1,386 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — Dashboard</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-selling.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__upgrade">
+          <p>Maximize your yield with Pro.</p>
+          <button class="btn-upgrade">Upgrade Plan</button>
+        </div>
+        <a href="settings.html" class="sidebar__link sidebar__settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          <span>Settings</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar -->
+      <header class="dash-navbar">
+        <button class="navbar__toggle" id="mobile-menu-btn" aria-label="Toggle Sidebar">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <div class="dash-navbar__search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A8F89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search farm data...">
+        </div>
+        <div class="dash-navbar__actions">
+          <div class="dash-navbar__weather-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <span>Weather: 24°C</span>
+          </div>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          <div class="dash-navbar__avatar">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Content -->
+      <div class="dashboard-content">
+        
+        <!-- Hero Banner -->
+        <section class="dash-hero">
+          <div class="dash-hero__bg"></div>
+          <div class="dash-hero__overlay"></div>
+          <div class="dash-hero__content">
+            <h1 class="dash-hero__title">Good morning, Farmer</h1>
+            <p class="dash-hero__desc">Your fields are performing 12% above average this<br>week. 3 tasks require your attention.</p>
+          </div>
+        </section>
+
+        <!-- KPI Grid -->
+        <section class="dash-kpi-grid">
+          
+          <div class="kpi-card">
+            <div class="kpi-card__header">
+              <div class="kpi-card__icon kpi-card__icon--blue">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              </div>
+              <span class="kpi-card__badge kpi-card__badge--positive">+2.4%</span>
+            </div>
+            <h3 class="kpi-card__title">SOIL MOISTURE</h3>
+            <p class="kpi-card__value">42.8%</p>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-card__header">
+              <div class="kpi-card__icon kpi-card__icon--red">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg>
+              </div>
+              <span class="kpi-card__badge kpi-card__badge--negative">-1.0%</span>
+            </div>
+            <h3 class="kpi-card__title">TEMPERATURE</h3>
+            <p class="kpi-card__value">24.5°C</p>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-card__header">
+              <div class="kpi-card__icon kpi-card__icon--teal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg>
+              </div>
+              <span class="kpi-card__badge kpi-card__badge--neutral">Stable</span>
+            </div>
+            <h3 class="kpi-card__title">HUMIDITY</h3>
+            <p class="kpi-card__value">68%</p>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-card__header">
+              <div class="kpi-card__icon kpi-card__icon--green">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+              </div>
+              <span class="kpi-card__badge kpi-card__badge--positive">+8.2%</span>
+            </div>
+            <h3 class="kpi-card__title">YIELD EST.</h3>
+            <p class="kpi-card__value">8.4 t/ha</p>
+          </div>
+
+        </section>
+
+        <!-- Main Grid (Chart + Weather) -->
+        <section class="dash-main-grid">
+          
+          <!-- Chart Card -->
+          <div class="dash-card chart-card">
+            <div class="chart-card__header">
+              <div>
+                <h3 class="dash-card__title">Analytics Overview</h3>
+                <p class="dash-card__subtitle">Yield growth trends over last 30 days</p>
+              </div>
+              <div class="chart-card__toggle">
+                <button class="toggle-btn toggle-btn--active">Weekly</button>
+                <button class="toggle-btn">Monthly</button>
+              </div>
+            </div>
+            
+            <div class="chart-container">
+              <!-- Mock Chart Bars -->
+              <div class="chart-bars">
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 35%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 25%"></div>
+                  <span class="chart-label">WK 1</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 48%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 38%"></div>
+                  <span class="chart-label">WK 2</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 55%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 45%"></div>
+                  <span class="chart-label">WK 3</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 65%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 55%"></div>
+                  <span class="chart-label">WK 4</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 80%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 70%"></div>
+                  <span class="chart-label">WK 5</span>
+                </div>
+                <div class="chart-bar-group">
+                  <div class="chart-bar chart-bar--bg" style="height: 95%"></div>
+                  <div class="chart-bar chart-bar--fg" style="height: 85%"></div>
+                  <span class="chart-label">WK 6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Weather Card -->
+          <div class="dash-card weather-card">
+            <div class="weather-card__header">
+              <h3 class="dash-card__title">Weather</h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2D4D3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            
+            <div class="weather-card__current">
+              <div class="weather-card__icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2D4D3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="M4.93 4.93l1.41 1.41"></path><path d="M17.66 17.66l1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="M6.34 17.66l-1.41 1.41"></path><path d="M19.07 4.93l-1.41 1.41"></path><path d="M12 7a5 5 0 0 0-4.54 7.11 5.5 5.5 0 0 0 1.94 10.89h5.2a4 4 0 0 0 .5-7.97 5 5 0 0 0-3.1-10.03z"></path></svg>
+              </div>
+              <div class="weather-card__info">
+                <div class="weather-card__temp">24°C</div>
+                <div class="weather-card__desc">Partly Cloudy</div>
+              </div>
+            </div>
+
+            <div class="weather-card__forecast">
+              <div class="weather-card__row">
+                <span class="weather-card__day">Tomorrow</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D4D3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path><path d="M16 20l-2 2"></path><path d="M8 20l-2 2"></path><path d="M12 20l-2 2"></path><path d="M16 16l-2 2"></path><path d="M8 16l-2 2"></path><path d="M12 16l-2 2"></path></svg>
+                <span class="weather-card__hl">21° / 18°</span>
+              </div>
+              <div class="weather-card__row">
+                <span class="weather-card__day">Wednesday</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D4D3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <span class="weather-card__hl">26° / 20°</span>
+              </div>
+              <div class="weather-card__row">
+                <span class="weather-card__day">Thursday</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D4D3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                <span class="weather-card__hl">23° / 19°</span>
+              </div>
+            </div>
+
+            <button class="btn-weather-full">Full Forecast</button>
+            
+            <!-- Floating Add Button -->
+            <button class="btn-floating-add">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Status Cards -->
+        <section class="dash-status-grid">
+          
+          <div class="status-card">
+            <div class="status-card__icon status-card__icon--red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9l-3.1 3.1M2 9l3.1 3.1M20 14h2M2 14h2M20 19l-3.1-3.1M2 19l3.1-3.1M12 2v2M12 20v2"></path><circle cx="12" cy="14" r="5"></circle><path d="M9.5 9.5l1.5 1.5M14.5 9.5l-1.5 1.5"></path></svg>
+            </div>
+            <h3 class="status-card__title">Pest Control</h3>
+            <p class="status-card__desc">No critical threats detected today. 2 traps need inspection.</p>
+          </div>
+
+          <div class="status-card">
+            <div class="status-card__icon status-card__icon--teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+            </div>
+            <h3 class="status-card__title">Irrigation</h3>
+            <p class="status-card__desc">Scheduled cycle starts in 2 hours for Sector B-12.</p>
+          </div>
+
+          <div class="status-card">
+            <div class="status-card__icon status-card__icon--blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+            </div>
+            <h3 class="status-card__title">Crop Disease</h3>
+            <p class="status-card__desc">Early warning for leaf rust in neighboring sectors.</p>
+          </div>
+
+        </section>
+
+        <!-- Bottom Grid -->
+        <section class="dash-bottom-grid">
+          
+          <!-- Recent Activity -->
+          <div class="dash-card activity-card">
+            <h3 class="dash-card__title dash-card__title--large">Recent Activity</h3>
+            
+            <div class="activity-list">
+              <div class="activity-item">
+                <div class="activity-item__icon activity-item__icon--success">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <div class="activity-item__content">
+                  <h4 class="activity-item__title">Irrigation Complete</h4>
+                  <p class="activity-item__desc">Sector A-1 received 1200L over 45 minutes.</p>
+                </div>
+                <span class="activity-item__time">12m ago</span>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-item__icon activity-item__icon--warning">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                </div>
+                <div class="activity-item__content">
+                  <h4 class="activity-item__title">Low Moisture Alert</h4>
+                  <p class="activity-item__desc">Sector C-4 dropped below 30% moisture threshold.</p>
+                </div>
+                <span class="activity-item__time">2h ago</span>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-item__icon activity-item__icon--info">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                </div>
+                <div class="activity-item__content">
+                  <h4 class="activity-item__title">Report Generated</h4>
+                  <p class="activity-item__desc">Monthly yield projection report is ready for review.</p>
+                </div>
+                <span class="activity-item__time">5h ago</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smart Tip -->
+          <div class="dash-card tip-card">
+            <div class="tip-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="M5 5l1.5 1.5"></path><path d="M17.5 17.5L19 19"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="M5 19l1.5-1.5"></path><path d="M17.5 6.5L19 5"></path></svg>
+            </div>
+            <h3 class="tip-card__title">Smart Farming Tip</h3>
+            <p class="tip-card__desc">Increasing nitrogen levels by 5% in Sector B during the next watering cycle could boost corn yield by up to 12% based on current soil data.</p>
+            <a href="#" class="tip-card__link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="../js/pages/dashboard.js"></script>
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>

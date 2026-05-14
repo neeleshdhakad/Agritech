@@ -1,0 +1,354 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — Weather</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+  <link rel="stylesheet" href="../css/pages/weather.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-selling.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="btn-upgrade" style="background:#bbf7d0; color:#0d1e15;">Upgrade Plan</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar Special Format for Weather -->
+      <header class="dash-navbar weather-nav">
+        <div class="weather-nav__title-area">
+          <h1 class="weather-nav__title">Weather Intelligence</h1>
+          <div class="dash-navbar__weather-pill" style="background:transparent; border-bottom: 2px solid #396f52; border-radius:0; padding-bottom: 4px;">
+            <span class="weather-label" style="color:#2d4d3d;">Weather: 24°C</span>
+          </div>
+        </div>
+        <div class="dash-navbar__actions">
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          <div class="dash-navbar__avatar">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+          </div>
+        </div>
+      </header>
+
+      <div class="dashboard-content" style="padding-top: 0;">
+        
+        <!-- Climate Alert Bar -->
+        <div class="climate-alert">
+          <div class="climate-alert__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </div>
+          <p class="climate-alert__text">CLIMATE ALERT: Severe thunderstorm warning in effect for your sector until 18:00. Secure equipment and sensitive crops.</p>
+          <button class="climate-alert__btn">View Details</button>
+        </div>
+
+        <!-- Top Weather Grid -->
+        <section class="weather-top-grid">
+          
+          <!-- Hero Weather Card -->
+          <div class="weather-hero-card">
+            <div class="weather-hero-card__bg"></div>
+            <div class="weather-hero-card__overlay"></div>
+            
+            <div class="weather-hero-card__content">
+              <div class="weather-hero-card__main-info">
+                <div class="weather-hero-card__condition">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path><polyline points="12 4 12 10 16 10"></polyline></svg>
+                  <span>Cloudy Intervals</span>
+                </div>
+                <div class="weather-hero-card__temp-row">
+                  <h2 class="weather-hero-card__temp">24°</h2>
+                  <span class="weather-hero-card__realfeel">RealFeel 26°</span>
+                </div>
+              </div>
+              
+              <div class="weather-hero-card__stats">
+                <div class="weather-stat">
+                  <span class="weather-stat__label">PRECIPITATION</span>
+                  <strong class="weather-stat__value">12% Chance</strong>
+                </div>
+                <div class="weather-stat">
+                  <span class="weather-stat__label">DEW POINT</span>
+                  <strong class="weather-stat__value">18°C</strong>
+                </div>
+                <div class="weather-stat">
+                  <span class="weather-stat__label">VISIBILITY</span>
+                  <strong class="weather-stat__value">14 km</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rainfall Forecast -->
+          <div class="dash-card rainfall-card">
+            <div class="card-header-flex">
+              <h3 class="dash-card__title">Rainfall Forecast</h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2d4d3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+            </div>
+            
+            <div class="rainfall-chart-area">
+              <!-- Placeholder for chart -->
+              <div class="rainfall-axis">
+                <span>08:00</span>
+                <span>10:00</span>
+                <span>12:00</span>
+                <span>14:00</span>
+                <span>16:00</span>
+              </div>
+            </div>
+
+            <div class="rainfall-accumulation">
+              <div class="accumulation-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d4d3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2"></path><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path></svg>
+              </div>
+              <div class="accumulation-text">
+                <span class="acc-label">Avg. Daily Accumulation</span>
+                <strong class="acc-value">4.2mm Expected</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7-Day Outlook -->
+        <section class="outlook-section">
+          <div class="outlook-header">
+            <h3 class="section-title">7-Day Outlook</h3>
+            <div class="outlook-controls">
+              <button class="nav-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+              <button class="nav-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+            </div>
+          </div>
+
+          <div class="outlook-grid">
+            <div class="outlook-card">
+              <span class="outlook-day">Monday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">28°</span>
+                <span class="temp-low">18°</span>
+              </div>
+            </div>
+            
+            <div class="outlook-card outlook-card--active">
+              <span class="outlook-day">Tuesday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path><circle cx="15" cy="5" r="2"></circle></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">24°</span>
+                <span class="temp-low">16°</span>
+              </div>
+            </div>
+
+            <div class="outlook-card">
+              <span class="outlook-day">Wednesday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path><path d="M16 20l-2 2"></path><path d="M8 20l-2 2"></path><path d="M12 20l-2 2"></path><path d="M16 16l-2 2"></path><path d="M8 16l-2 2"></path><path d="M12 16l-2 2"></path></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">21°</span>
+                <span class="temp-low">15°</span>
+              </div>
+            </div>
+
+            <div class="outlook-card">
+              <span class="outlook-day">Thursday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path><polygon points="12 14 10 18 12 18 10 22 14 16 12 16 14 14 12 14"></polygon></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">19°</span>
+                <span class="temp-low">14°</span>
+              </div>
+            </div>
+
+            <div class="outlook-card">
+              <span class="outlook-day">Friday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">22°</span>
+                <span class="temp-low">17°</span>
+              </div>
+            </div>
+
+            <div class="outlook-card">
+              <span class="outlook-day">Saturday</span>
+              <div class="outlook-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></div>
+              <div class="outlook-temps">
+                <span class="temp-high">27°</span>
+                <span class="temp-low">19°</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Weather Details -->
+        <section class="weather-bottom-grid">
+          
+          <!-- Humidity -->
+          <div class="dash-card detail-card">
+            <div class="card-header-flex">
+              <h3 class="dash-card__title">Humidity</h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7a8f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+            </div>
+            
+            <div class="detail-card__body">
+              <div class="ring-chart ring-chart--large" data-percentage="70">
+                <svg viewBox="0 0 36 36" class="circular-chart">
+                  <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  <path class="circle" stroke-dasharray="70, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                </svg>
+                <div class="ring-value-large">
+                  <strong>70%</strong>
+                  <span>Optimal</span>
+                </div>
+              </div>
+            </div>
+            
+            <p class="detail-card__footer-text">Conditions are ideal for foliar spraying within the next 2 hours.</p>
+          </div>
+
+          <!-- Wind Dynamics -->
+          <div class="dash-card detail-card">
+            <div class="card-header-flex">
+              <h3 class="dash-card__title">Wind Dynamics</h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7a8f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg>
+            </div>
+            
+            <div class="detail-card__body">
+              <div class="wind-info">
+                <div class="wind-speed">
+                  <strong>14.5</strong>
+                  <span>km/h</span>
+                </div>
+                <div class="wind-dir">Northeasterly Breeze</div>
+              </div>
+              
+              <div class="wind-progress">
+                <div class="wind-progress-bar">
+                  <div class="wind-progress-fill" style="width: 45%;"></div>
+                </div>
+                <div class="wind-progress-labels">
+                  <span>LOW</span>
+                  <span>MODERATE</span>
+                  <span>HIGH</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- UV Exposure -->
+          <div class="dash-card detail-card">
+            <div class="card-header-flex">
+              <h3 class="dash-card__title">UV Exposure</h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7a8f89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </div>
+            
+            <div class="detail-card__body uv-body">
+              <div class="uv-badge">6</div>
+              <div class="uv-info">
+                <strong>High Risk</strong>
+                <span>10:00 AM - 4:00 PM</span>
+              </div>
+              <button class="btn-floating-add uv-action-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </button>
+            </div>
+            
+            <p class="detail-card__footer-text">Protective measures recommended for outdoor workforce during peak solar hours.</p>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>

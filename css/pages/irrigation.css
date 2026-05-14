@@ -1,0 +1,481 @@
+﻿/* ============================================
+   Agritech — Irrigation Specific Styles
+   ============================================ */
+
+/* ── Top Grid ── */
+.irrig-top-grid {
+  display: grid;
+  grid-template-columns: 2.4fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.card-header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+/* ── Water Usage Analytics ── */
+.water-analytics-card {
+  padding: 28px;
+}
+
+.rings-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.ring-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f8faf9;
+  border-radius: 16px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.ring-chart {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin-bottom: 16px;
+}
+
+.circular-chart {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 250px;
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #eef1ef;
+  stroke-width: 3.5;
+}
+
+.circle {
+  fill: none;
+  stroke-width: 3.5;
+  stroke: #2d4d3d; /* Dark Green */
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.ring-chart--light .circle {
+  stroke: #8ebfa6; /* Light Green */
+}
+
+.ring-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a2e2a;
+}
+
+.ring-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ring-label strong {
+  font-size: 0.72rem;
+  color: #1a2e2a;
+  letter-spacing: 0.05em;
+}
+
+.ring-label span {
+  font-size: 0.65rem;
+  color: #7a8f89;
+  letter-spacing: 0.05em;
+}
+
+/* ── Smart Recommendations ── */
+.smart-rec-card {
+  background: #ffffff;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.smart-rec-icon {
+  width: 44px;
+  height: 44px;
+  background: #2d4d3d;
+  color: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.smart-rec-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.smart-rec-desc {
+  font-size: 0.85rem;
+  color: #5c7b6b;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.smart-rec-action-box {
+  background: #0d1e15;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.action-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.action-box-header strong {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge--green-text {
+  background: rgba(142, 191, 166, 0.2);
+  color: #8ebfa6;
+}
+
+.smart-rec-action-box p {
+  font-size: 0.78rem;
+  color: #8dae9d;
+  line-height: 1.5;
+}
+
+.btn-apply-opt {
+  width: 100%;
+  padding: 12px;
+  background: #396f52;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: auto;
+}
+
+.btn-apply-opt:hover {
+  background: #468663;
+}
+
+/* ── Irrigation Schedule ── */
+.schedule-section {
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.schedule-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-icon-only {
+  background: transparent;
+  border: none;
+  color: #1a2e2a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.gantt-chart {
+  position: relative;
+}
+
+.gantt-axis {
+  display: flex;
+  border-bottom: 1px solid #eef1ef;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  padding-left: 100px; /* Space for labels */
+}
+
+.gantt-axis span {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #a0ada8;
+  letter-spacing: 0.05em;
+  text-align: left;
+}
+
+.gantt-axis .axis-active {
+  color: #396f52;
+}
+
+.current-time-line {
+  position: absolute;
+  top: 36px;
+  bottom: 0;
+  left: calc(100px + 45%); /* Mock position */
+  width: 1px;
+  background: #396f52;
+  z-index: 10;
+}
+
+.current-time-line::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #396f52;
+}
+
+.gantt-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 32px;
+}
+
+.gantt-row {
+  display: flex;
+  align-items: center;
+}
+
+.gantt-label {
+  width: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  flex-shrink: 0;
+}
+
+.gantt-track {
+  position: relative;
+  flex: 1;
+  height: 32px;
+}
+
+.gantt-block {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.gantt-block--active {
+  background: #396f52;
+}
+
+.gantt-block--forecast {
+  background: #eef1ef;
+}
+
+.gantt-add-btn {
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+}
+
+/* ── Bottom Grid ── */
+.irrig-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 24px;
+}
+
+/* Trends Chart */
+.trends-card {
+  padding: 28px;
+}
+
+.trends-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.trends-legend {
+  display: flex;
+  gap: 16px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #1a2e2a;
+}
+
+.trends-legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dot--dark { background: #2e5941; }
+.dot--light { background: #bbf7d0; }
+
+.trends-chart-mock {
+  width: 100%;
+  height: 200px;
+}
+
+.mock-line-chart {
+  width: 100%;
+  height: 100%;
+}
+
+/* Right Side Cards */
+.irrig-bottom-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.total-usage-card {
+  padding: 24px;
+}
+
+.usage-value-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.usage-number {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  line-height: 1;
+}
+
+.usage-unit {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+.usage-trend {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.system-alerts-card {
+  position: relative;
+  background: #0d1e15;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.alerts-title {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #5c7b6b;
+  margin-bottom: 16px;
+}
+
+.alert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.alert-dot {
+  width: 6px;
+  height: 6px;
+  background: #8ebfa6;
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.alert-item p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #eef1ef;
+}
+
+.alerts-bg-icon {
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  z-index: 1;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1200px) {
+  .irrig-top-grid, .irrig-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .rings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .rings-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .gantt-axis span {
+    display: none;
+  }
+  
+  .gantt-track {
+    overflow-x: auto;
+  }
+}

@@ -1,0 +1,296 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — Crop Disease Diagnostics</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+  <link rel="stylesheet" href="../css/pages/crop-disease.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-selling.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="btn-upgrade" style="background:#bbf7d0; color:#0d1e15;">Upgrade Plan</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar -->
+      <header class="dash-navbar">
+        <button class="navbar__toggle" id="mobile-menu-btn" aria-label="Toggle Sidebar">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <div class="dash-navbar__search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A8F89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search crops or diseases...">
+        </div>
+        <div class="dash-navbar__actions">
+          <div class="dash-navbar__weather-pill" style="background:transparent; color:#7a8f89;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <span>Weather: 24°C</span>
+          </div>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          <div class="dash-navbar__avatar">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div class="dashboard-content">
+        
+        <!-- Page Header -->
+        <div class="page-header" style="align-items:flex-end;">
+          <div class="page-header__title-area">
+            <h1 class="page-title" style="font-size:2.4rem; letter-spacing:-0.03em;">AI Disease Diagnostics</h1>
+            <p class="page-subtitle" style="max-width:550px;">Leveraging neural networks to identify crop pathogens in real-time. Upload an image of your crop to receive instant diagnostic data and precision treatment plans.</p>
+          </div>
+          <div class="ai-status">
+            <span class="ai-status__label">AI ENGINE STATUS</span>
+            <span class="ai-status__value"><span class="dot"></span> ACTIVE: V.2.4 "Emerald"</span>
+          </div>
+        </div>
+
+        <!-- Top Grid -->
+        <section class="disease-top-grid">
+          
+          <!-- Scan Area -->
+          <div class="scan-area-card">
+            <div class="scan-area__bg"></div>
+            <div class="scan-area__overlay"></div>
+            
+            <div class="scan-area__tag scan-area__tag--top">FOV: 120.4°</div>
+            <div class="scan-area__tag scan-area__tag--bottom">SPECTRAL_ANALYSIS: ENABLED</div>
+            
+            <div class="scan-area__content">
+              <div class="scan-area__icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+              </div>
+              <h2 class="scan-area__title">Initialize Scan</h2>
+              <p class="scan-area__desc">Drag and drop crop images or use your device camera</p>
+              
+              <button class="btn-dark" style="margin-top:24px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                Upload Crop Image
+              </button>
+            </div>
+          </div>
+
+          <!-- Diagnostic Result -->
+          <div class="dash-card result-card">
+            <div class="card-header-flex">
+              <h3 class="dash-card__title">Diagnostic<br>Result</h3>
+              <span class="badge badge--green-light" style="font-size:0.65rem; border-radius:12px; padding:6px 12px;">LATEST<br>SCAN</span>
+            </div>
+            
+            <div class="result-highlight">
+              <div class="result-highlight__info">
+                <span class="result-label">IDENTIFIED CONDITION</span>
+                <h4 class="result-condition">Leaf Rust<br>(Puccinia<br>triticina)</h4>
+              </div>
+              <div class="result-highlight__score">
+                <div class="score-value">98%</div>
+                <div class="score-label">CONFIDENCE<br>SCORE</div>
+              </div>
+            </div>
+            
+            <div class="result-progress">
+              <div class="progress-bar progress-bar--green" style="width: 98%;"></div>
+            </div>
+            
+            <div class="symptoms-list">
+              <h5 class="symptoms-title">Observed Symptoms</h5>
+              <div class="symptom-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <span>Small, circular orange-brown pustules</span>
+              </div>
+              <div class="symptom-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <span>Discoloration spreading across leaf blade</span>
+              </div>
+              <div class="symptom-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <span>Chlorotic halo surrounding primary lesions</span>
+              </div>
+            </div>
+            
+            <button class="btn-outline-full" style="color:#1a2e2a; border-color:#1a2e2a; display:flex; justify-content:center; gap:8px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              View Similar Historical Cases
+            </button>
+            
+            <button class="btn-floating-add" style="right:-12px; bottom:-12px; background:#396f52;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><line x1="12" y1="9" x2="12" y2="17"></line><line x1="8" y1="13" x2="16" y2="13"></line></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Recommended Action Plan -->
+        <section class="dash-card action-plan-card">
+          <div class="action-plan-header">
+            <div class="action-plan-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><line x1="12" y1="14" x2="12" y2="18"></line><line x1="10" y1="16" x2="14" y2="16"></line></svg>
+            </div>
+            <div class="action-plan-title-wrap">
+              <h3 class="dash-card__title" style="font-size:1.4rem;">Agritech Recommended Action Plan</h3>
+              <p class="dash-card__subtitle">Precision AI-generated steps to mitigate infection and prevent spread.</p>
+            </div>
+          </div>
+          
+          <div class="phases-grid">
+            <!-- Phase 1 -->
+            <div class="phase-col">
+              <h4 class="phase-title phase-title--green">PHASE 1: IMMEDIATE TREATMENT</h4>
+              
+              <div class="phase-step">
+                <div class="step-num">01</div>
+                <div class="step-content">
+                  <h5 class="step-title">Apply Triazole Fungicides</h5>
+                  <p class="step-desc">Deploy via precision drone sprayers in affected Sector 4-B and 4-C only to minimize chemical usage.</p>
+                </div>
+              </div>
+              
+              <div class="phase-step">
+                <div class="step-num">02</div>
+                <div class="step-content">
+                  <h5 class="step-title">Isolate Infected Biomass</h5>
+                  <p class="step-desc">Prune heavily infected lower leaves and dispose of in airtight containment to stop spore airborne drift.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Phase 2 -->
+            <div class="phase-col">
+              <h4 class="phase-title phase-title--brown">PHASE 2: PREVENTION & MONITORING</h4>
+              
+              <div class="phase-step">
+                <div class="step-num">03</div>
+                <div class="step-content">
+                  <h5 class="step-title">Adjust Irrigation Micro-climate</h5>
+                  <p class="step-desc">Reduce leaf wetness period by switching to sub-surface drip irrigation for the next 14 days.</p>
+                </div>
+              </div>
+              
+              <div class="phase-step">
+                <div class="step-num">04</div>
+                <div class="step-content">
+                  <h5 class="step-title">Genetic Rotation Strategy</h5>
+                  <p class="step-desc">For the next planting cycle, the AI recommends Rust-Resistant Cultivar 'Agri-Titan 2' based on current soil data.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="order-banner">
+            <div class="order-banner__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+            </div>
+            <div class="order-banner__info">
+              <h4 class="order-banner__title">Order Recommended Treatment Kit</h4>
+              <p class="order-banner__desc">Includes Triazole solution and specialized pruning kit. Delivery to Farm #102 in 4 hours.</p>
+            </div>
+            <button class="btn-light" style="color:#0d1e15; border:none; padding:12px 32px; font-weight:700; display:flex; flex-direction:column; align-items:center; border-radius:8px; line-height:1.2;">
+              Order Now —<br>
+              <span style="font-size:1.1rem;">$142.00</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>

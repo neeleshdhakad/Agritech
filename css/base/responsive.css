@@ -1,0 +1,111 @@
+﻿/* ============================================
+   Agritech — Responsive Breakpoints
+   ============================================ */
+
+/* ── Tablet (max-width: 1024px) ── */
+@media (max-width: 1024px) {
+  :root {
+    --sidebar-width: 0px;
+    --page-padding: var(--space-4);
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .auth-layout__right {
+    display: none;
+  }
+
+  .auth-layout__left {
+    padding: var(--space-6);
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ── Mobile Large (max-width: 768px) ── */
+@media (max-width: 768px) {
+  h1, .h1 { font-size: var(--fs-3xl); }
+  h2, .h2 { font-size: var(--fs-2xl); }
+  h3, .h3 { font-size: var(--fs-xl); }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-auto-fit,
+  .grid-auto-fill {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header__title {
+    font-size: var(--fs-2xl);
+  }
+
+  .content-area {
+    padding: var(--space-4);
+    padding-top: calc(var(--navbar-height) + var(--space-4));
+  }
+
+  .container {
+    padding: 0 var(--space-4);
+  }
+
+  .d-none-mobile { display: none !important; }
+  .d-block-mobile { display: block !important; }
+}
+
+/* ── Mobile Small (max-width: 480px) ── */
+@media (max-width: 480px) {
+  :root {
+    --page-padding: var(--space-3);
+    --navbar-height: 56px;
+  }
+
+  h1, .h1 { font-size: var(--fs-2xl); }
+  h2, .h2 { font-size: var(--fs-xl); }
+
+  .content-area {
+    padding: var(--space-3);
+    padding-top: calc(var(--navbar-height) + var(--space-3));
+  }
+}
+
+/* ── Desktop Large (min-width: 1440px) ── */
+@media (min-width: 1440px) {
+  :root {
+    --page-padding: var(--space-8);
+  }
+}
+
+/* ── Print ── */
+@media print {
+  .sidebar,
+  .navbar,
+  .toast-container {
+    display: none !important;
+  }
+
+  .app-main {
+    margin-left: 0 !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+}

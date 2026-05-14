@@ -1,0 +1,665 @@
+/* ============================================
+   Agritech — Dashboard Specific Styles
+   ============================================ */
+
+/* ── Layout Overrides ── */
+.dashboard-body {
+  background: #e8f4ed; /* Light mint green bg */
+  color: #1a2e2a;
+}
+
+.dashboard-main {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.dashboard-content {
+  padding: 24px 32px 40px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ── Top Navbar ── */
+.dash-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: transparent;
+}
+
+.dash-navbar__search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  padding: 10px 16px;
+  width: 320px;
+  transition: all 0.2s ease;
+}
+
+.dash-navbar__search:focus-within {
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dash-navbar__search input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.88rem;
+  color: #1a2e2a;
+}
+
+.dash-navbar__search input::placeholder {
+  color: #a0ada8;
+}
+
+.dash-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dash-navbar__weather-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #d4e8dd;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #2d4d3d;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.dash-navbar__icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2d4d3d;
+  background: transparent;
+  transition: background 0.2s ease;
+}
+
+.dash-navbar__icon-btn:hover {
+  background: rgba(45, 77, 61, 0.08);
+}
+
+.dash-navbar__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dash-navbar__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Mobile Menu Toggle ── */
+.navbar__toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #1a2e2a;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.navbar__toggle:hover {
+  background: rgba(26, 46, 42, 0.05);
+}
+
+/* ── Hero Banner ── */
+.dash-hero {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 40px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dash-hero__bg {
+  position: absolute;
+  inset: 0;
+  background: url('../../assets/images/hero/farm-hero-bg.png') center/cover;
+}
+
+.dash-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(12, 28, 20, 0.85) 0%, rgba(12, 28, 20, 0.4) 100%);
+}
+
+.dash-hero__content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+}
+
+.dash-hero__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.dash-hero__desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 400px;
+}
+
+/* ── KPI Grid ── */
+.dash-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.kpi-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.kpi-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.kpi-card__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-card__icon--blue { background: #e0f2fe; color: #0284c7; }
+.kpi-card__icon--red { background: #fee2e2; color: #dc2626; }
+.kpi-card__icon--teal { background: #ccfbf1; color: #0f766e; }
+.kpi-card__icon--green { background: #dcfce7; color: #16a34a; }
+
+.kpi-card__badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.kpi-card__badge--positive { color: #16a34a; }
+.kpi-card__badge--negative { color: #dc2626; }
+.kpi-card__badge--neutral { color: #475569; }
+
+.kpi-card__title {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #7a8f89;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.kpi-card__value {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+/* ── Main Grid (Chart + Weather) ── */
+.dash-main-grid {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 20px;
+}
+
+.dash-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.dash-card__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a2e2a;
+}
+
+.dash-card__subtitle {
+  font-size: 0.85rem;
+  color: #7a8f89;
+  margin-top: 4px;
+}
+
+/* Chart Card */
+.chart-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.chart-card__toggle {
+  display: flex;
+  background: #f1f5f2;
+  border-radius: 20px;
+  padding: 4px;
+}
+
+.toggle-btn {
+  padding: 6px 16px;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #7a8f89;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.toggle-btn--active {
+  background: #396f52;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(57, 111, 82, 0.25);
+}
+
+.chart-container {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  min-height: 220px;
+}
+
+.chart-bars {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+  padding-bottom: 24px;
+}
+
+.chart-bar-group {
+  position: relative;
+  width: 48px;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.chart-bar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  border-radius: 6px 6px 0 0;
+}
+
+.chart-bar--bg {
+  background: #f0f4f2;
+  z-index: 1;
+}
+
+.chart-bar--fg {
+  background: #396f52;
+  z-index: 2;
+}
+
+.chart-label {
+  position: absolute;
+  bottom: -24px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #7a8f89;
+}
+
+/* Weather Card */
+.weather-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.weather-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.weather-card__current {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.weather-card__icon {
+  color: #396f52;
+}
+
+.weather-card__temp {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a2e2a;
+  line-height: 1;
+}
+
+.weather-card__desc {
+  font-size: 0.85rem;
+  color: #7a8f89;
+  margin-top: 4px;
+}
+
+.weather-card__forecast {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.weather-card__row {
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.weather-card__day {
+  flex: 1;
+  color: #1a2e2a;
+  font-weight: 500;
+}
+
+.weather-card__row svg {
+  margin-right: 16px;
+  color: #396f52;
+}
+
+.weather-card__hl {
+  color: #7a8f89;
+  width: 60px;
+  text-align: right;
+}
+
+.btn-weather-full {
+  width: 100%;
+  padding: 14px;
+  background: #0d1e15;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.btn-weather-full:hover {
+  background: #1a2e2a;
+}
+
+.btn-floating-add {
+  position: absolute;
+  right: -12px;
+  bottom: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #396f52;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(57, 111, 82, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.btn-floating-add:hover {
+  transform: scale(1.05);
+}
+
+/* ── Status Grid ── */
+.dash-status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.status-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.status-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.status-card__icon--red { background: #fee2e2; color: #dc2626; }
+.status-card__icon--teal { background: #ccfbf1; color: #0f766e; }
+.status-card__icon--blue { background: #e0f2fe; color: #0284c7; }
+
+.status-card__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  margin-bottom: 8px;
+}
+
+.status-card__desc {
+  font-size: 0.8rem;
+  color: #7a8f89;
+  line-height: 1.5;
+  max-width: 240px;
+}
+
+/* ── Bottom Grid ── */
+.dash-bottom-grid {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 20px;
+}
+
+.activity-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-card__title--large {
+  font-size: 1.35rem;
+  margin-bottom: 24px;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.activity-item__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7f5;
+  flex-shrink: 0;
+}
+
+.activity-item__icon--success { color: #16a34a; }
+.activity-item__icon--warning { color: #475569; }
+.activity-item__icon--info { color: #475569; }
+
+.activity-item__content {
+  flex: 1;
+}
+
+.activity-item__title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a2e2a;
+  margin-bottom: 4px;
+}
+
+.activity-item__desc {
+  font-size: 0.8rem;
+  color: #7a8f89;
+  line-height: 1.4;
+}
+
+.activity-item__time {
+  font-size: 0.72rem;
+  color: #a0ada8;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Smart Tip Card */
+.tip-card {
+  background: #0d1e15;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.tip-card__icon {
+  margin-bottom: 20px;
+  color: #8dae9d;
+}
+
+.tip-card__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.tip-card__desc {
+  font-size: 0.88rem;
+  color: #8dae9d;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.tip-card__link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.tip-card__link:hover {
+  gap: 12px;
+}
+
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .dash-main-grid,
+  .dash-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dash-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .dash-status-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .dash-navbar {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    padding: 16px;
+  }
+  
+  .dash-navbar {
+    padding: 16px;
+  }
+  
+  .dash-navbar__search {
+    order: 3;
+    width: 100%;
+    margin-top: 16px;
+  }
+  
+  .dash-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .chart-bars {
+    overflow-x: auto;
+  }
+}

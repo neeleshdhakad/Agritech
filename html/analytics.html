@@ -1,0 +1,348 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — Analytics</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+  <link rel="stylesheet" href="../css/pages/analytics.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="selling-location.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="btn-upgrade" style="background:#cbfbe0; color:#0d1e15; border: 1px solid #cbfbe0; display:flex; align-items:center; justify-content:center; gap:8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+          Upgrade Plan
+        </button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar -->
+      <header class="dash-navbar">
+        <button class="navbar__toggle" id="mobile-menu-btn" aria-label="Toggle Sidebar">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <div class="dash-navbar__search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A8F89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search analytics...">
+        </div>
+        <div class="dash-navbar__actions">
+          <div class="dash-navbar__weather-pill" style="background:transparent; color:#7a8f89; border-bottom: 2px solid #396f52; border-radius:0; padding-bottom:4px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2d4d3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <span style="color:#2d4d3d;">Weather: 24°C</span>
+          </div>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          <div class="dash-navbar__avatar">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div class="dashboard-content">
+        
+        <!-- Page Header -->
+        <div class="page-header" style="align-items:flex-start;">
+          <div class="page-header__title-area">
+            <h1 class="page-title" style="font-size:2.4rem;">Farm Performance<br>Overview</h1>
+            <p class="page-subtitle">Real-time agricultural intelligence and productivity tracking.</p>
+          </div>
+          <div class="page-header__actions" style="margin-top: 16px;">
+            <div class="time-toggle-group">
+              <button class="toggle-btn toggle-btn--active">Last 30 Days</button>
+              <button class="toggle-btn">Quarterly</button>
+              <button class="toggle-btn">Yearly</button>
+            </div>
+            <button class="btn-primary" style="background:#0d1e15; border-color:#0d1e15; padding: 12px 24px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Export<br>Report
+            </button>
+          </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <section class="analytics-kpi-grid">
+          
+          <div class="analytics-card">
+            <div class="analytics-card__header">
+              <div class="analytics-icon analytics-icon--green"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></div>
+              <div class="analytics-trend trend--up">+12.4%</div>
+            </div>
+            <div class="analytics-info">
+              <span class="analytics-label">Total Yield</span>
+              <div class="analytics-value">12,450 <span class="analytics-unit">tons</span></div>
+            </div>
+            <div class="analytics-progress">
+              <div class="progress-bar" style="width: 75%; background:#1a2e2a;"></div>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <div class="analytics-card__header">
+              <div class="analytics-icon analytics-icon--teal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg></div>
+              <div class="analytics-trend trend--up">+8.2%</div>
+            </div>
+            <div class="analytics-info">
+              <span class="analytics-label">Total Revenue</span>
+              <div class="analytics-value">$428,900</div>
+            </div>
+            <div class="analytics-progress">
+              <div class="progress-bar" style="width: 65%; background:#1a2e2a;"></div>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <div class="analytics-card__header">
+              <div class="analytics-icon analytics-icon--red"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></div>
+              <div class="analytics-trend trend--down">-2.1%</div>
+            </div>
+            <div class="analytics-info">
+              <span class="analytics-label">Resource Efficiency</span>
+              <div class="analytics-value">94.2%</div>
+            </div>
+            <div class="analytics-progress">
+              <div class="progress-bar" style="width: 94.2%; background:#8ebfa6;"></div>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <div class="analytics-card__header">
+              <div class="analytics-icon analytics-icon--grey"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg></div>
+              <div class="analytics-trend trend--neutral" style="color:#16a34a;">Optimal</div>
+            </div>
+            <div class="analytics-info">
+              <span class="analytics-label">Active Monitoring</span>
+              <div class="analytics-value">2,400 <span class="analytics-unit">Nodes</span></div>
+            </div>
+            <div class="analytics-progress">
+              <div class="progress-bar" style="width: 100%; background:#1a2e2a;"></div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Middle Grid -->
+        <section class="analytics-middle-grid">
+          
+          <div class="dash-card yield-chart-card">
+            <div class="card-header-flex" style="margin-bottom:32px;">
+              <div>
+                <h2 class="section-title">Yield vs. Productivity</h2>
+                <p class="dash-card__subtitle">Correlating production output with machinery efficiency.</p>
+              </div>
+              <div class="chart-legend">
+                <span><span class="dot dot--dark"></span> YIELD</span>
+                <span><span class="dot dot--light"></span> EFFICIENCY</span>
+              </div>
+            </div>
+            
+            <div class="yield-chart-mock">
+              <svg viewBox="0 0 800 300" preserveAspectRatio="none" class="curved-chart">
+                <!-- Y Axis Labels -->
+                <text x="0" y="20" class="axis-label">100%</text>
+                <text x="0" y="95" class="axis-label">75%</text>
+                <text x="0" y="170" class="axis-label">50%</text>
+                <text x="0" y="245" class="axis-label">25%</text>
+                <text x="0" y="295" class="axis-label">0%</text>
+                
+                <!-- Grid Lines -->
+                <line x1="30" y1="165" x2="800" y2="165" stroke="#f4f7f5" stroke-width="1"></line>
+                
+                <!-- Area Fill for Dark Line -->
+                <path d="M30 280 Q 100 240, 200 260 T 400 250 T 600 150 T 800 130 L 800 300 L 30 300 Z" fill="rgba(26, 46, 42, 0.05)"></path>
+                
+                <!-- Light Dashed Line (Efficiency) -->
+                <path d="M30 220 Q 150 210, 250 240 T 450 180 T 650 140 T 800 120" fill="none" stroke="#a3c9b4" stroke-width="3" stroke-dasharray="6,6"></path>
+                
+                <!-- Dark Solid Line (Yield) -->
+                <path d="M30 280 Q 100 240, 200 260 T 400 250 T 600 150 T 800 130" fill="none" stroke="#1a2e2a" stroke-width="3"></path>
+                
+                <!-- X Axis Labels -->
+                <text x="70" y="300" class="axis-label">WK 01</text>
+                <text x="210" y="300" class="axis-label">WK 02</text>
+                <text x="350" y="300" class="axis-label">WK 03</text>
+                <text x="490" y="300" class="axis-label">WK 04</text>
+                <text x="630" y="300" class="axis-label">WK 05</text>
+                <text x="770" y="300" class="axis-label">WK 06</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="dash-card finance-card">
+            <h2 class="section-title" style="margin-bottom:8px;">Financial Health</h2>
+            <p class="dash-card__subtitle" style="margin-bottom:24px;">Monthly revenue vs. expense breakdown.</p>
+            
+            <div class="finance-bars">
+              <div class="fin-bar-item">
+                <div class="fin-bar-header">
+                  <span class="fin-label">Revenue Growth</span>
+                  <strong class="fin-value" style="color:#16a34a;">$124K</strong>
+                </div>
+                <div class="fin-progress"><div class="fin-fill fin-fill--green" style="width: 75%;"></div></div>
+              </div>
+
+              <div class="fin-bar-item">
+                <div class="fin-bar-header">
+                  <span class="fin-label">Operating Expenses</span>
+                  <strong class="fin-value" style="color:#16a34a;">$42K</strong>
+                </div>
+                <div class="fin-progress"><div class="fin-fill fin-fill--dark" style="width: 30%;"></div></div>
+              </div>
+
+              <div class="fin-bar-item">
+                <div class="fin-bar-header">
+                  <span class="fin-label">Logistics & Supply</span>
+                  <strong class="fin-value" style="color:#16a34a;">$18K</strong>
+                </div>
+                <div class="fin-progress"><div class="fin-fill fin-fill--light" style="width: 15%;"></div></div>
+              </div>
+            </div>
+            
+            <div class="profit-margin-box">
+              <div class="profit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+              </div>
+              <div class="profit-info">
+                <span class="profit-label">NET PROFIT MARGIN</span>
+                <strong class="profit-value">28.4% <span class="profit-trend">(+4% vs LY)</span></strong>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Bottom Grid -->
+        <section class="analytics-bottom-grid">
+          
+          <div class="intelligence-card">
+            <h2 class="intelligence-title">Strategic Intelligence Report</h2>
+            <p class="intelligence-desc">Our predictive models suggest a high probability of pest migration from the northern sector in the next 14 days. Irrigation cycles should be adjusted to 110% of standard capacity for the Maize block.</p>
+            
+            <div class="intelligence-metrics">
+              <div class="int-metric-box">
+                <span class="int-label">PEST RISK LEVEL</span>
+                <strong class="int-value">Elevated (C3)</strong>
+              </div>
+              <div class="int-metric-box">
+                <span class="int-label">SOIL MOISTURE</span>
+                <strong class="int-value">78% Optimal</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-status-card">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="Field" class="field-bg">
+            <div class="field-overlay">
+              <div class="field-info-box">
+                <div class="field-text">
+                  <span class="field-label">FIELD STATUS</span>
+                  <strong class="field-name">Northern Block A-12</strong>
+                </div>
+                <div class="field-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a2e2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>

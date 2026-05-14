@@ -1,0 +1,390 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agritech — Selling Location</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Base Styles -->
+  <link rel="stylesheet" href="../css/base/variables.css">
+  <link rel="stylesheet" href="../css/base/reset.css">
+  <link rel="stylesheet" href="../css/base/typography.css">
+  <link rel="stylesheet" href="../css/base/global.css">
+  <link rel="stylesheet" href="../css/base/utilities.css">
+  <link rel="stylesheet" href="../css/base/responsive.css">
+
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="../css/components/sidebar.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  
+  <!-- Page Styles -->
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+  <link rel="stylesheet" href="../css/pages/selling-location.css">
+</head>
+<body class="dashboard-body">
+
+  <div class="app">
+    
+    <!-- ════════════ SIDEBAR ════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar__header">
+        <h2 class="sidebar__logo">Agritech</h2>
+        <span class="sidebar__sublogo">Premium Farm Mgmt</span>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="sidebar__menu">
+          <li class="sidebar__item">
+            <a href="dashboard.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="pest-control.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <span>Pest Control</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="irrigation.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              <span>Irrigation</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="weather.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Weather</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="crop-disease.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+              <span>Crop Disease</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="marketplace.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              <span>Marketplace</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="selling-location.html" class="sidebar__link active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Selling Location</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="analytics.html" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              <span>Analytics</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button class="btn-upgrade" style="background:#cbfbe0; color:#0d1e15; border: 1px solid #cbfbe0; display:flex; align-items:center; justify-content:center; gap:8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          Upgrade Plan
+        </button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <!-- ════════════ MAIN CONTENT ════════════ -->
+    <main class="app-main dashboard-main">
+      
+      <!-- Top Navbar -->
+      <header class="dash-navbar">
+        <button class="navbar__toggle" id="mobile-menu-btn" aria-label="Toggle Sidebar">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <div class="dash-navbar__search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A8F89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search markets, buyers...">
+        </div>
+        <div class="dash-navbar__actions">
+          <div class="dash-navbar__weather-pill" style="background:transparent; color:#7a8f89;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <span>Weather: 24°C</span>
+          </div>
+          <button class="dash-navbar__icon-btn" style="position:relative;">
+            <span class="notification-dot"></span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </button>
+          <button class="dash-navbar__icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </button>
+          <div class="dash-navbar__avatar">
+            <img src="../assets/images/hero/farm-hero-bg.png" alt="User avatar">
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div class="dashboard-content">
+        
+        <!-- Page Header -->
+        <div class="page-header" style="align-items:flex-end;">
+          <div class="page-header__title-area">
+            <h1 class="page-title" style="font-size:2.4rem;">Market Trends</h1>
+            <p class="page-subtitle">Real-time agricultural commodity prices and strategic selling insights.</p>
+          </div>
+          <div class="page-header__actions">
+            <button class="btn-outline" style="background:#ffffff; border-color:#ffffff;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Export Report
+            </button>
+            <button class="btn-primary" style="background:#2e5941; border-color:#2e5941;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              New Listing
+            </button>
+          </div>
+        </div>
+
+        <!-- Crop Prices Grid -->
+        <section class="crop-prices-grid">
+          
+          <div class="crop-price-card">
+            <div class="crop-price-card__header">
+              <div class="crop-icon crop-icon--blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v13H3V8"></path><path d="M1 3h22v5H1z"></path><path d="M10 12h4v4h-4z"></path></svg></div>
+              <div class="crop-trend trend--up"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> +2.4%</div>
+            </div>
+            <div class="crop-info">
+              <h3 class="crop-name">Wheat</h3>
+              <span class="crop-variety">Grade A Sharbati</span>
+            </div>
+            <div class="crop-value">
+              <span class="currency">₹2,450</span> <span class="unit">/ Quintal</span>
+            </div>
+          </div>
+
+          <div class="crop-price-card">
+            <div class="crop-price-card__header">
+              <div class="crop-icon crop-icon--teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg></div>
+              <div class="crop-trend trend--down"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg> -0.8%</div>
+            </div>
+            <div class="crop-info">
+              <h3 class="crop-name">Corn</h3>
+              <span class="crop-variety">Hybrid Yellow</span>
+            </div>
+            <div class="crop-value">
+              <span class="currency">₹1,920</span> <span class="unit">/ Quintal</span>
+            </div>
+          </div>
+
+          <div class="crop-price-card">
+            <div class="crop-price-card__header">
+              <div class="crop-icon crop-icon--orange"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></div>
+              <div class="crop-trend trend--up"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> +5.1%</div>
+            </div>
+            <div class="crop-info">
+              <h3 class="crop-name">Rice</h3>
+              <span class="crop-variety">Basmati 1121</span>
+            </div>
+            <div class="crop-value">
+              <span class="currency">₹4,800</span> <span class="unit">/ Quintal</span>
+            </div>
+          </div>
+
+          <div class="crop-price-card crop-price-card--dark">
+            <div class="crop-price-card__header">
+              <div class="crop-icon crop-icon--dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v13H3V8"></path><path d="M1 3h22v5H1z"></path><path d="M10 12h4v4h-4z"></path></svg></div>
+              <div class="crop-trend trend--up-light"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> +1.2%</div>
+            </div>
+            <div class="crop-info">
+              <h3 class="crop-name">Soybean</h3>
+              <span class="crop-variety">Black Variety</span>
+            </div>
+            <div class="crop-value">
+              <span class="currency">₹3,150</span> <span class="unit">/ Quintal</span>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Middle Section (Charts & Activity) -->
+        <section class="market-middle-grid">
+          
+          <div class="dash-card price-fluct-card">
+            <div class="card-header-flex">
+              <div>
+                <h2 class="section-title" style="margin-bottom:4px;">Price Fluctuations</h2>
+                <p class="dash-card__subtitle">30-day index comparison across primary crops</p>
+              </div>
+              <div class="dropdown-filter">
+                <span>Last 30 Days</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </div>
+            </div>
+            
+            <div class="bar-chart-mock">
+              <div class="chart-bars-wrap">
+                <!-- Mock Bars -->
+                <div class="bar-col"><div class="bar" style="height: 40%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 50%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 35%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 60%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 55%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 70%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 65%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 45%"></div></div>
+                <div class="bar-col"><div class="bar bar--active" style="height: 85%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 75%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 60%"></div></div>
+                <div class="bar-col"><div class="bar" style="height: 65%"></div></div>
+              </div>
+              <div class="chart-axis-x">
+                <span>MAY 01</span>
+                <span>MAY 10</span>
+                <span>MAY 20</span>
+                <span>MAY 30</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card market-activity-card">
+            <h2 class="section-title" style="margin-bottom:24px;">Market Activity</h2>
+            
+            <div class="activity-stats-list">
+              <div class="activity-stat-item">
+                <div class="stat-icon stat-icon--green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></div>
+                <div class="stat-info">
+                  <strong>12 Active Buyers</strong>
+                  <span>Within 15km radius</span>
+                </div>
+              </div>
+              
+              <div class="activity-stat-item">
+                <div class="stat-icon stat-icon--teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+                <div class="stat-info">
+                  <strong>Avg. Closing Time</strong>
+                  <span>4.2 hours per sale</span>
+                </div>
+              </div>
+
+              <div class="activity-stat-item">
+                <div class="stat-icon stat-icon--orange"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+                <div class="stat-info">
+                  <strong>Trust Index</strong>
+                  <span>98.4% Secure payments</span>
+                </div>
+              </div>
+            </div>
+            
+            <button class="btn-outline-full" style="margin-top:auto;">View Historical Data</button>
+          </div>
+
+        </section>
+
+        <!-- Bottom Section (Map & Buyers) -->
+        <section class="market-bottom-grid">
+          
+          <!-- Nearby Mandis Map -->
+          <div class="dash-card map-card" style="padding:0; overflow:hidden; display:flex; flex-direction:column;">
+            <div style="padding:24px 24px 16px;">
+              <h2 class="section-title">Nearby Mandis & Buyers</h2>
+            </div>
+            <div class="map-container">
+              <img src="../assets/images/hero/farm-hero-bg.png" alt="Map View" class="map-bg">
+              <div class="map-overlay-dark"></div>
+              
+              <!-- Map Pins Mock -->
+              <div class="map-pin" style="top: 40%; left: 35%;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#f59e0b" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <div class="pin-label">Indore Mandi</div>
+              </div>
+              
+              <div class="map-pin" style="top: 75%; left: 55%;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#f59e0b" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <div class="pin-label">Star Exports</div>
+              </div>
+
+              <div class="map-pin" style="top: 30%; left: 70%;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#f59e0b" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Rated Buyers -->
+          <div class="dash-card buyers-card">
+            <h2 class="section-title" style="margin-bottom:24px;">Top Rated Buyers</h2>
+            
+            <div class="buyers-list">
+              
+              <div class="buyer-item">
+                <div class="buyer-header">
+                  <div class="buyer-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></div>
+                  <div class="buyer-info-main">
+                    <h4>Global Grain Traders</h4>
+                    <div class="buyer-rating"><span class="star">★</span> 4.8 <span>(124 reviews)</span></div>
+                  </div>
+                  <div class="buyer-meta">
+                    <span class="buyer-dist">3.2 km</span>
+                    <span class="buyer-status active">Active Now</span>
+                  </div>
+                </div>
+                <div class="buyer-actions">
+                  <button class="btn-dark-full" style="flex: 2;">Call Now</button>
+                  <button class="btn-outline-full" style="flex: 1; padding: 10px;">Details</button>
+                </div>
+              </div>
+
+              <div class="buyer-item">
+                <div class="buyer-header">
+                  <div class="buyer-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3z"></path><path d="M3 9h18"></path><path d="M9 21V9"></path></svg></div>
+                  <div class="buyer-info-main">
+                    <h4>Pioneer Agro Hub</h4>
+                    <div class="buyer-rating"><span class="star">★</span> 4.6 <span>(89 reviews)</span></div>
+                  </div>
+                  <div class="buyer-meta">
+                    <span class="buyer-dist">5.8 km</span>
+                    <span class="buyer-status">Closes at 6 PM</span>
+                  </div>
+                </div>
+                <div class="buyer-actions">
+                  <button class="btn-dark-full" style="flex: 2;">Call Now</button>
+                  <button class="btn-outline-full" style="flex: 1; padding: 10px;">Details</button>
+                </div>
+              </div>
+
+              <div class="buyer-item">
+                <div class="buyer-header">
+                  <div class="buyer-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+                  <div class="buyer-info-main">
+                    <h4>Elite Mills Pvt Ltd</h4>
+                    <div class="buyer-rating"><span class="star">★</span> 4.9 <span>(210 reviews)</span></div>
+                  </div>
+                  <div class="buyer-meta">
+                    <span class="buyer-dist">8.1 km</span>
+                    <span class="buyer-status active">24/7 Open</span>
+                  </div>
+                </div>
+                <div class="buyer-actions">
+                  <button class="btn-dark-full" style="flex: 2;">Call Now</button>
+                  <button class="btn-outline-full" style="flex: 1; padding: 10px;">Details</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+<script src="../js/components/sidebar.js"></script>
+</body>
+</html>
